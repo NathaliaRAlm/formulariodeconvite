@@ -16,7 +16,43 @@
     </aside>
 
     <main class="content">
-      
+      <div class="text">
+        <p>Crie seu convite</p>
+      </div>
+      <form action="">
+        <fieldset>
+          <legend>Sobre o evento</legend>
+            <label for="titulo">Título</label>
+              <input type="text" id="titulo" name="titulo" placeholder="Nome do evento">
+            <label for="inicio">Início</label>
+              <input type="datetime-local" id="inicio" name="inicio" placeholder="DD/MM/AAAA, --:--">
+            <label for="fim">Fim</label>
+              <input type="datetime-local" id="fim" name="fim" placeholder="DD/MM/AAAA, --:--">
+          <span>Tipo</span>
+            <label>
+              <input type="radio" name="tipo" value="presencial" checked>
+            Presencial
+            </label>
+            <label>
+              <input type="radio" name="tipo" value="online">
+            Online
+            </label>
+            <label for="local">Local</label>
+              <input type="text" id="local" name="local" placeholder="Link ou endereço">
+            <label for="descricao">Descrição</label>
+              <textarea id="descricao" name="descricao" placeholder="Escreva sobre os detalhes do evento"></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Personalização</legend>
+    <!-- aqui vão: Cor principal, Tema do evento... -->
+        </fieldset>
+      </form>
+
+
+
+
+
     </main>
   </div>
 </body>
