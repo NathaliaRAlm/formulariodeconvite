@@ -19,8 +19,8 @@
       <div class="text">
         <p>Crie seu convite</p>
       </div>
-      <form action="">
-        <fieldset>
+<form action="">
+<fieldset>
           <legend>Sobre o evento</legend>
             <label for="titulo">Título</label>
               <input type="text" id="titulo" name="titulo" placeholder="Nome do evento">
@@ -28,7 +28,7 @@
               <input type="datetime-local" id="inicio" name="inicio" placeholder="DD/MM/AAAA, --:--">
             <label for="fim">Fim</label>
               <input type="datetime-local" id="fim" name="fim" placeholder="DD/MM/AAAA, --:--">
-          <span>Tipo</span>
+    <span>Tipo</span>
             <label>
               <input type="radio" name="tipo" value="presencial" checked>
             Presencial
@@ -41,18 +41,149 @@
               <input type="text" id="local" name="local" placeholder="Link ou endereço">
             <label for="descricao">Descrição</label>
               <textarea id="descricao" name="descricao" placeholder="Escreva sobre os detalhes do evento"></textarea>
-        </fieldset>
+</fieldset>
 
-        <fieldset>
+<fieldset>
           <legend>Personalização</legend>
-    <!-- aqui vão: Cor principal, Tema do evento... -->
-        </fieldset>
+        <span>Cor principal</span>
+          <label>
+            <input type="radio" name="cor" value="azul" checked>
+          </label>
+          <label>
+            <input type="radio" name="cor" value="roxo-escuro">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="roxo">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="rosa-pink">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="rosa">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="vermelho">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="laranja">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="amarelo-pastel">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="amarelo">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="verde">
+          </label>
+          <label>
+            <input type="radio" name="cor" value="verde-agua">
+          </label>
+    <span>Tema do evento</span>
+      <label>
+        <input type="radio" name="tema" value="aniversario" checked>
+        <img src="assets/themes/Image.svg" alt="Tema aniversário">
+        <span>Aniversário</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="infantil">
+        <img src="assets/themes/Image-1.svg" alt="Tema infantil">
+        <span>Infantil</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="formatura">
+        <img src="assets/themes/Image-2.svg" alt="formatura">
+        <span>Formatura</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="casamento">
+        <img src="assets/themes/Image-3.svg" alt="casamento">
+        <span>Casamento</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="cha de bebe">
+        <img src="assets/themes/Image-4.svg" alt="cha de bebe">
+        <span>Chá de bebê</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="cha de panela">
+        <img src="assets/themes/Image-5.svg" alt="cha de panela">
+        <span>Chá de panela</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="carnaval">
+        <img src="assets/themes/Image-6.svg" alt="Tema carnaval">
+        <span>Carnaval</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="pascoa">
+        <img src="assets/themes/Image-7.svg" alt="Tema pascoa">
+        <span>Páscoa</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="sao joao">
+        <img src="assets/themes/Image-8.svg" alt="Tema sao joao">
+        <span>São João</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="halloween">
+        <img src="assets/themes/Image-9.svg" alt="Tema halloween">
+        <span>Helloween</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="natal">
+        <img src="assets/themes/Image-10.svg" alt="Tema natal">
+        <span>Natal</span>
+      </label>
+      <label>
+        <input type="radio" name="tema" value="outro">
+        <img src="assets/themes/Image-11.svg" alt="outro">
+        <span>Outro</span>
+      </label>
+
+      <label>
+       <input type="checkbox" name="estilo" value="escuro">
+      Escuro
+      </label>
+
+      <label for="capa">Foto de capa</label>
+        <input type="file" id="capa" name="capa" accept="image/*">
+</fieldset>
+
+<fieldset>
+  <legend>
+    <img src="assets/icons/contact.svg" alt="contact">
+    Dados para contato
+  </legend>
+
+      <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+
+      <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+      
+      <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999">
+
+      <label>
+        <input type="checkbox" name="termos" required checked>
+      Li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>
+      </label>
+
+      <label>
+        <input type="checkbox" name="promo_email">
+      Aceito receber atualizações e promoções por e-mail
+      </label>
+
+      <label>
+        <input type="checkbox" name="promo_sms">
+        Aceito receber atualizações e promoções por SMS
+      </label>
+
+      <button type="submit">Gerar convite</button>
+      
+      </fieldset>        
       </form>
-
-
-
-
-
     </main>
   </div>
 </body>
