@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.brand {
+  width: 380px;
+  flex-shrink: 0; /* fixo, não encolhe nem rola */
+  background-color: var(--shape-body);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-image: url('../assets/Background.png');
+  background-size: cover;
+  background-position: center;
+  background-color: var(--shape-body); 
+}
+
+.brand img:first-of-type {
+  width: 60px;
+}
+
+.brand h1 {
+  font-family: var(--font-logo);
+  font-size: var(--font-size-logo);
+  color: var(--color-pink);
+}
+
+.brand p {
+  font-family: var(--font-body);
+  font-size: var(--font-size-body-md);
+  color: var(--color-text-body);
+}
+
+
+.content {
+  flex: 1;
+  overflow-y: auto; /* só essa parte rola */
+  padding: 40px;
+}

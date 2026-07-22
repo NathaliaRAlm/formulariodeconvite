@@ -20,7 +20,7 @@
 --color-green: #59ff91;
 --color-cyan: #59fff9;
 
---inbut-base: #1c1f21;
+--input-base: #1c1f21;
 --input-stroke: #363b40;
 --input-placeholder: #869198;
 
@@ -44,6 +44,8 @@
 --font-size-body-md: 16px;
 --font-size-body-sm: 14px;
 --font-size-body-xs: 12px;
+
+--font-weight-heading: bold;
 }
 
 body {

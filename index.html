@@ -15,7 +15,6 @@
       <img src="assets/Logo.svg" alt="logo festivite">
       <h1>Festivite</h1>
       <p>Crie um convite digital para seu evento</p>
-      <img src="assets/Background.png" alt="background invite">
     </aside>
 
     <main class="content">
@@ -24,32 +23,57 @@
       </div>
 <form action="">
 <fieldset>
-          <legend>Sobre o evento</legend>
+          <legend>
+            <img src="assets/icons heading/calendar.svg" alt="calendar">
+            Sobre o evento
+          </legend>
             <label for="titulo">Título</label>
               <input type="text" id="titulo" name="titulo" placeholder="Nome do evento">
-            <label for="inicio">Início</label>
-              <input type="datetime-local" id="inicio" name="inicio" placeholder="DD/MM/AAAA, --:--">
-            <label for="fim">Fim</label>
-              <input type="datetime-local" id="fim" name="fim" placeholder="DD/MM/AAAA, --:--">
+
+<div class="evento-row">
+  <div>
+    <label for="inicio">Início</label>
+    <input type="datetime-local" id="inicio" name="inicio" placeholder="DD/MM/AAAA, --:--">
+  </div>
+  <div>
+    <label for="fim">Fim</label>
+    <input type="datetime-local" id="fim" name="fim" placeholder="DD/MM/AAAA, --:--">
+  </div>
+</div>
+
+<div class="evento-row">
+  <div>
     <span>Tipo</span>
-            <label>
-              <input type="radio" name="tipo" value="presencial" checked>
-            Presencial
-            </label>
-            <label>
-              <input type="radio" name="tipo" value="online">
-            Online
-            </label>
-            <label for="local">Local</label>
-              <input type="text" id="local" name="local" placeholder="Link ou endereço">
-            <label for="descricao">Descrição</label>
-              <textarea id="descricao" name="descricao" placeholder="Escreva sobre os detalhes do evento"></textarea>
+    <div class="tipo-group">
+      <label>
+        <img src="assets/icons/building-2.svg" alt="icone de predio">
+        <input type="radio" name="tipo" value="presencial" checked>
+        Presencial
+      </label>
+      <label>
+        <img src="assets/icons/video.svg" alt="icone de camera">
+        <input type="radio" name="tipo" value="online">
+        Online
+      </label>
+    </div>
+  </div>
+  <div>
+    <label for="local">Local</label>
+    <input type="text" id="local" name="local" placeholder="Link ou endereço">
+  </div>
+</div>
+<label for="descricao">Descrição</label>
+<textarea id="descricao" name="descricao" placeholder="Escreva sobre os detalhes do evento"></textarea>
 </fieldset>
 
 <fieldset>
-          <legend>Personalização</legend>
+          <legend>
+  <img src="assets/icons heading/paintbrush-vertical.svg" alt="paintbrush">
+  Personalização
+        </legend>
         <span>Cor principal</span>
-          <label>
+  <div class="cor-group">
+<label>
             <input type="radio" name="cor" value="brand-light" checked>
           </label>
           <label>
@@ -82,8 +106,9 @@
           <label>
             <input type="radio" name="cor" value="cyan">
           </label>
-
+  </div>
     <span>Tema do evento</span>
+  <div class="tema-group">
       <label>
         <input type="radio" name="tema" value="aniversario" checked>
         <img src="assets/themes/Image.svg" alt="Tema aniversário">
@@ -132,7 +157,7 @@
       <label>
         <input type="radio" name="tema" value="halloween">
         <img src="assets/themes/Image-9.svg" alt="Tema halloween">
-        <span>Helloween</span>
+        <span>Halloween</span>
       </label>
       <label>
         <input type="radio" name="tema" value="natal">
@@ -144,34 +169,56 @@
         <img src="assets/themes/Image-11.svg" alt="outro">
         <span>Outro</span>
       </label>
+  </div>
 
-      <label>
-       <input type="checkbox" name="estilo" value="escuro">
-      Escuro
-      </label>
+<div class="personalizacao-row"> 
+<div class="estilo-row">
+  <span>Estilo</span>
+  <div class="estilo-control">
+    <div class="switch">
+      <input type="checkbox" name="estilo" value="escuro" id="estilo">
+    </div>
+    <label for="estilo">Escuro</label>
+  </div>
+</div>
 
-      <label for="capa">Foto de capa</label>
-        <input type="file" id="capa" name="capa" accept="image/*">
+<div class="file-upload">
+  <span>Foto de capa</span>
+  <div class="file-upload-row">
+    <label for="capa" class="file-button">
+      <img src="assets/label/upload-1.svg" alt="icone de upload">
+      Selecionar
+    </label>
+    <input type="file" id="capa" name="capa" accept="image/*">
+    <span class="file-name">Nenhum arquivo selecionado</span>
+  </div>
+</div>
+</div>
+
 </fieldset>
 
 <fieldset>
   <legend>
-    <img src="assets/icons/contact.svg" alt="contact">
+    <img src="assets/icons heading/contact.svg" alt="contact">
     Dados para contato
   </legend>
-
+      
       <label for="nome">Nome</label>
         <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
-
-      <label for="email">E-mail</label>
-        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
-      
-      <label for="telefone">Telefone</label>
-        <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999">
+      <div class="contato-row">
+        <div>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+        </div>
+        <div>
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999">
+        </div>
+      </div>
 
       <label>
         <input type="checkbox" name="termos" required checked>
-      Li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>
+        Li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>
       </label>
 
       <label>
